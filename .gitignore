@@ -1,0 +1,47 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Build output
+dist/
+build/
+out/
+*.egg-info/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Next.js
+.next/
+next-env.d.ts
+
+# Future database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Future uploaded receipt storage
+uploads/
+
+# Misc
+*.tmp
+*.bak
